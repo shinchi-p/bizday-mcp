@@ -2,7 +2,11 @@
 
 営業日計算を提供するMCPサーバーです。Goで、SDKを使わずに書いています。
 
-Qiitaの記事のサンプルコードです。公式SDK（[modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk)）が
+次の記事のサンプルコードです。
+
+[Go言語でMCPサーバーを書いてみて理解する（SDK未使用）](https://qiita.com/shinchi-p/items/d40243fbab2a394d02ca)
+
+公式SDK（[modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk)）が
 あるので、本番ではそちらを使ってください。ここでは、MCPが何をしているのかを見るために
 JSON-RPC 2.0 を直接扱っています。
 
