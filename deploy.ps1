@@ -1,4 +1,4 @@
-# MCPサーバーを Lambda(arm64) + Function URL にデプロイする。
+﻿# MCPサーバーを Lambda(arm64) + Function URL にデプロイする。
 #
 #   .\deploy.ps1 create   ... 初回。関数を作って Function URL を有効にする
 #   .\deploy.ps1 update   ... 2回目以降。コードだけ入れ替える
